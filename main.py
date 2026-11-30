@@ -1,13 +1,19 @@
-idade = int(input("Qual a sua idade: "))
-altura = float(input("Qual a sua altura: "))
+dia = int(input("Digite um número: (1 - 7)"))
 
-if idade < 4:
-    print("Entrada gratuita! Precisa de acompanhante!")
-elif idade <= 12 and altura >= 1.20:
-    print("Meia-entrada infantil. Pode ir em todos os brinquedos!")
-elif idade <= 12 and altura < 1.20:
-    print("Meia-entrada infantil. Apenas brinquedos para crianças!")
-elif idade >= 13 and idade <= 64:
-    print("Entrada inteira!")
-else:
-    print("Entrada gratuita para idosos (65+)!")
+match dia:
+    case 1:
+        print("Domingo")
+    case 2:
+        print("Segunda-feira")
+    case 3:
+        print("Terça-feira")
+    case 4:
+        print("Quarta-feira")
+    case 5:
+        print("Quinta-feira")
+    case 6:
+        print("Sexta-feira")
+    case 7:
+        print("Sábado")
+    case _:
+        print("Dia inválido")
