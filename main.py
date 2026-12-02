@@ -1,9 +1,7 @@
-num1 = float(input("Escolha um número: "))
-num2 = float(input("Escolha um outro número: "))
+numero = float(input("Digite um número: "))
 
-soma = num1 + num2
-subtração = num1 - num2
-divisão = num1  / num2
-multiplicação = num1 * num2
+dobro = numero * 2
+triplo = numero * 3
+metade = numero * 0.5
 
-print(f"A soma dos números é: {soma}. A subtração dos números é {subtração}. A divisão dos números é {divisão}. A multiplicação dos números é {multiplicação}. ")
+print(f"O número é {numero}, O seu dobro é {dobro}, O seu triplo é {triplo} E a sua metade é {metade}.")
